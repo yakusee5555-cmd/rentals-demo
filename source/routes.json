@@ -1,0 +1,442 @@
+{
+  "/": {
+    "title": "Self Drive Car Rental in Pune | Samarth Rentals",
+    "indexable": false,
+    "kind": "main"
+  },
+  "/cars/": {
+    "title": "Self-drive cars in Pune | Samarth Rentals",
+    "indexable": false,
+    "kind": "car"
+  },
+  "/bikes/": {
+    "title": "Rental bikes and scooters in Pune | Samarth Rentals",
+    "indexable": false,
+    "kind": "bike"
+  },
+  "/cars/swift/": {
+    "title": "Maruti Suzuki Swift rental in Pune | Samarth Rentals",
+    "indexable": false,
+    "kind": "car"
+  },
+  "/cars/baleno/": {
+    "title": "Maruti Suzuki Baleno rental in Pune | Samarth Rentals",
+    "indexable": false,
+    "kind": "car"
+  },
+  "/cars/dzire/": {
+    "title": "Maruti Suzuki Dzire rental in Pune | Samarth Rentals",
+    "indexable": false,
+    "kind": "car"
+  },
+  "/cars/creta/": {
+    "title": "Hyundai Creta rental in Pune | Samarth Rentals",
+    "indexable": false,
+    "kind": "car"
+  },
+  "/cars/thar/": {
+    "title": "Mahindra Thar 4x4 rental in Pune | Samarth Rentals",
+    "indexable": false,
+    "kind": "car"
+  },
+  "/cars/ertiga/": {
+    "title": "Maruti Suzuki Ertiga rental in Pune | Samarth Rentals",
+    "indexable": false,
+    "kind": "car"
+  },
+  "/cars/innova/": {
+    "title": "Toyota Innova Crysta rental in Pune | Samarth Rentals",
+    "indexable": false,
+    "kind": "car"
+  },
+  "/cars/bmw/": {
+    "title": "BMW 3 Series rental in Pune | Samarth Rentals",
+    "indexable": false,
+    "kind": "car"
+  },
+  "/cars/traveller/": {
+    "title": "Force Traveller 12-Seater rental in Pune | Samarth Rentals",
+    "indexable": false,
+    "kind": "car"
+  },
+  "/cars/alto/": {
+    "title": "Maruti Suzuki Alto K10 rental in Pune | Samarth Rentals",
+    "indexable": false,
+    "kind": "car"
+  },
+  "/cars/wagonr/": {
+    "title": "Maruti Suzuki WagonR rental in Pune | Samarth Rentals",
+    "indexable": false,
+    "kind": "car"
+  },
+  "/cars/i20/": {
+    "title": "Hyundai i20 rental in Pune | Samarth Rentals",
+    "indexable": false,
+    "kind": "car"
+  },
+  "/cars/nexon/": {
+    "title": "Tata Nexon rental in Pune | Samarth Rentals",
+    "indexable": false,
+    "kind": "car"
+  },
+  "/cars/seltos/": {
+    "title": "Kia Seltos rental in Pune | Samarth Rentals",
+    "indexable": false,
+    "kind": "car"
+  },
+  "/cars/scorpio/": {
+    "title": "Mahindra Scorpio-N rental in Pune | Samarth Rentals",
+    "indexable": false,
+    "kind": "car"
+  },
+  "/cars/hycross/": {
+    "title": "Toyota Innova Hycross rental in Pune | Samarth Rentals",
+    "indexable": false,
+    "kind": "car"
+  },
+  "/bikes/activa/": {
+    "title": "Honda Activa 6G rental in Pune | Samarth Rentals",
+    "indexable": false,
+    "kind": "bike"
+  },
+  "/bikes/pulsar/": {
+    "title": "Bajaj Pulsar 150 rental in Pune | Samarth Rentals",
+    "indexable": false,
+    "kind": "bike"
+  },
+  "/bikes/classic350/": {
+    "title": "Royal Enfield Classic 350 rental in Pune | Samarth Rentals",
+    "indexable": false,
+    "kind": "bike"
+  },
+  "/bikes/duke/": {
+    "title": "KTM 390 Duke rental in Pune | Samarth Rentals",
+    "indexable": false,
+    "kind": "bike"
+  },
+  "/bikes/himalayan/": {
+    "title": "Royal Enfield Himalayan 411 rental in Pune | Samarth Rentals",
+    "indexable": false,
+    "kind": "bike"
+  },
+  "/bikes/access/": {
+    "title": "Suzuki Access 125 rental in Pune | Samarth Rentals",
+    "indexable": false,
+    "kind": "bike"
+  },
+  "/bikes/jupiter/": {
+    "title": "TVS Jupiter rental in Pune | Samarth Rentals",
+    "indexable": false,
+    "kind": "bike"
+  },
+  "/bikes/ntorq/": {
+    "title": "TVS Ntorq 125 rental in Pune | Samarth Rentals",
+    "indexable": false,
+    "kind": "bike"
+  },
+  "/bikes/fz/": {
+    "title": "Yamaha FZ-S rental in Pune | Samarth Rentals",
+    "indexable": false,
+    "kind": "bike"
+  },
+  "/bikes/hunter/": {
+    "title": "Royal Enfield Hunter 350 rental in Pune | Samarth Rentals",
+    "indexable": false,
+    "kind": "bike"
+  },
+  "/services/": {
+    "title": "Car Rental Services in Pune | Samarth Rentals",
+    "indexable": false,
+    "kind": "main"
+  },
+  "/services/self-drive-car-rental/": {
+    "title": "Self-drive car rental in Pune | Samarth Rentals",
+    "indexable": false,
+    "kind": "service"
+  },
+  "/services/budget-car-rental/": {
+    "title": "Budget car rental in Pune | Samarth Rentals",
+    "indexable": false,
+    "kind": "service"
+  },
+  "/services/automatic-car-rental/": {
+    "title": "Automatic car rental in Pune | Samarth Rentals",
+    "indexable": false,
+    "kind": "service"
+  },
+  "/services/suv-rental/": {
+    "title": "SUV rental in Pune | Samarth Rentals",
+    "indexable": false,
+    "kind": "service"
+  },
+  "/services/seven-seater-rental/": {
+    "title": "Seven-seater car rental in Pune | Samarth Rentals",
+    "indexable": false,
+    "kind": "service"
+  },
+  "/services/luxury-car-rental/": {
+    "title": "Luxury car rental in Pune | Samarth Rentals",
+    "indexable": false,
+    "kind": "service"
+  },
+  "/services/monthly-car-rental/": {
+    "title": "Monthly car rental in Pune | Samarth Rentals",
+    "indexable": false,
+    "kind": "service"
+  },
+  "/services/daily-car-rental/": {
+    "title": "Daily car rental in Pune | Samarth Rentals",
+    "indexable": false,
+    "kind": "service"
+  },
+  "/services/weekly-car-rental/": {
+    "title": "Weekly car rental in Pune | Samarth Rentals",
+    "indexable": false,
+    "kind": "service"
+  },
+  "/services/hourly-car-rental/": {
+    "title": "Hourly car rental in Pune | Samarth Rentals",
+    "indexable": false,
+    "kind": "service"
+  },
+  "/services/outstation-car-rental/": {
+    "title": "Outstation car rental in Pune | Samarth Rentals",
+    "indexable": false,
+    "kind": "service"
+  },
+  "/services/airport-car-rental/": {
+    "title": "Airport car rental in Pune | Samarth Rentals",
+    "indexable": false,
+    "kind": "service"
+  },
+  "/services/chauffeur-driven-rental/": {
+    "title": "Chauffeur-driven rental in Pune | Samarth Rentals",
+    "indexable": false,
+    "kind": "service"
+  },
+  "/services/corporate-car-rental/": {
+    "title": "Corporate car rental in Pune | Samarth Rentals",
+    "indexable": false,
+    "kind": "service"
+  },
+  "/services/wedding-event-car-rental/": {
+    "title": "Wedding and event car rental in Pune | Samarth Rentals",
+    "indexable": false,
+    "kind": "service"
+  },
+  "/services/tempo-traveller-rental/": {
+    "title": "Tempo Traveller rental in Pune | Samarth Rentals",
+    "indexable": false,
+    "kind": "service"
+  },
+  "/locations/": {
+    "title": "Self Drive Car Rental Pickup Areas in Pune | Samarth Rentals",
+    "indexable": false,
+    "kind": "main"
+  },
+  "/locations/balewadi/": {
+    "title": "Self Drive Car Rental in Balewadi | Samarth Rentals",
+    "indexable": false,
+    "kind": "location"
+  },
+  "/locations/baner/": {
+    "title": "Self Drive Car Rental in Baner | Samarth Rentals",
+    "indexable": false,
+    "kind": "location"
+  },
+  "/locations/wakad/": {
+    "title": "Self Drive Car Rental in Wakad | Samarth Rentals",
+    "indexable": false,
+    "kind": "location"
+  },
+  "/locations/hinjewadi/": {
+    "title": "Self Drive Car Rental in Hinjewadi | Samarth Rentals",
+    "indexable": false,
+    "kind": "location"
+  },
+  "/locations/aundh/": {
+    "title": "Self Drive Car Rental in Aundh | Samarth Rentals",
+    "indexable": false,
+    "kind": "location"
+  },
+  "/locations/kothrud/": {
+    "title": "Self Drive Car Rental in Kothrud | Samarth Rentals",
+    "indexable": false,
+    "kind": "location"
+  },
+  "/locations/viman-nagar/": {
+    "title": "Self Drive Car Rental in Viman Nagar | Samarth Rentals",
+    "indexable": false,
+    "kind": "location"
+  },
+  "/locations/magarpatta/": {
+    "title": "Self Drive Car Rental in Magarpatta | Samarth Rentals",
+    "indexable": false,
+    "kind": "location"
+  },
+  "/locations/pimpri-chinchwad/": {
+    "title": "Self Drive Car Rental in Pimpri-Chinchwad | Samarth Rentals",
+    "indexable": false,
+    "kind": "location"
+  },
+  "/locations/hadapsar/": {
+    "title": "Self Drive Car Rental in Hadapsar | Samarth Rentals",
+    "indexable": false,
+    "kind": "location"
+  },
+  "/locations/kharadi/": {
+    "title": "Self Drive Car Rental in Kharadi | Samarth Rentals",
+    "indexable": false,
+    "kind": "location"
+  },
+  "/locations/camp/": {
+    "title": "Self Drive Car Rental in Camp | Samarth Rentals",
+    "indexable": false,
+    "kind": "location"
+  },
+  "/locations/swargate/": {
+    "title": "Self Drive Car Rental in Swargate | Samarth Rentals",
+    "indexable": false,
+    "kind": "location"
+  },
+  "/locations/pune-airport/": {
+    "title": "Self Drive Car Rental in Pune Airport | Samarth Rentals",
+    "indexable": false,
+    "kind": "location"
+  },
+  "/locations/pune-railway-station/": {
+    "title": "Self Drive Car Rental in Pune Railway Station | Samarth Rentals",
+    "indexable": false,
+    "kind": "location"
+  },
+  "/locations/wagholi/": {
+    "title": "Self Drive Car Rental in Wagholi | Samarth Rentals",
+    "indexable": false,
+    "kind": "location"
+  },
+  "/locations/koregaon-park/": {
+    "title": "Self Drive Car Rental in Koregaon Park | Samarth Rentals",
+    "indexable": false,
+    "kind": "location"
+  },
+  "/locations/kalyani-nagar/": {
+    "title": "Self Drive Car Rental in Kalyani Nagar | Samarth Rentals",
+    "indexable": false,
+    "kind": "location"
+  },
+  "/locations/bavdhan/": {
+    "title": "Self Drive Car Rental in Bavdhan | Samarth Rentals",
+    "indexable": false,
+    "kind": "location"
+  },
+  "/locations/sinhagad-road/": {
+    "title": "Self Drive Car Rental in Sinhagad Road | Samarth Rentals",
+    "indexable": false,
+    "kind": "location"
+  },
+  "/locations/shivajinagar/": {
+    "title": "Self Drive Car Rental in Shivajinagar | Samarth Rentals",
+    "indexable": false,
+    "kind": "location"
+  },
+  "/locations/dattawadi/": {
+    "title": "Self Drive Car Rental in Dattawadi | Samarth Rentals",
+    "indexable": false,
+    "kind": "location"
+  },
+  "/locations/undri/": {
+    "title": "Self Drive Car Rental in Undri | Samarth Rentals",
+    "indexable": false,
+    "kind": "location"
+  },
+  "/locations/ravet/": {
+    "title": "Self Drive Car Rental in Ravet | Samarth Rentals",
+    "indexable": false,
+    "kind": "location"
+  },
+  "/locations/nigdi/": {
+    "title": "Self Drive Car Rental in Nigdi | Samarth Rentals",
+    "indexable": false,
+    "kind": "location"
+  },
+  "/locations/pimpri/": {
+    "title": "Self Drive Car Rental in Pimpri | Samarth Rentals",
+    "indexable": false,
+    "kind": "location"
+  },
+  "/locations/chinchwad/": {
+    "title": "Self Drive Car Rental in Chinchwad | Samarth Rentals",
+    "indexable": false,
+    "kind": "location"
+  },
+  "/guides/": {
+    "title": "Pune Road Trip & Car Rental Guides | Samarth Rentals",
+    "indexable": false,
+    "kind": "main"
+  },
+  "/guides/pune-to-lonavala/": {
+    "title": "Pune to Lonavala: a self-drive planning guide | Samarth Rentals",
+    "indexable": false,
+    "kind": "guide"
+  },
+  "/guides/pune-to-goa/": {
+    "title": "Planning a Pune to Goa rental road trip | Samarth Rentals",
+    "indexable": false,
+    "kind": "guide"
+  },
+  "/guides/pune-to-mumbai/": {
+    "title": "Pune to Mumbai by rental car | Samarth Rentals",
+    "indexable": false,
+    "kind": "guide"
+  },
+  "/guides/rental-documents/": {
+    "title": "Documents to prepare for a self-drive rental | Samarth Rentals",
+    "indexable": false,
+    "kind": "guide"
+  },
+  "/guides/rental-prices-pune/": {
+    "title": "How to compare self-drive rental prices in Pune | Samarth Rentals",
+    "indexable": false,
+    "kind": "guide"
+  },
+  "/guides/family-car-rental/": {
+    "title": "Choosing a rental car for a family trip | Samarth Rentals",
+    "indexable": false,
+    "kind": "guide"
+  },
+  "/guides/security-deposits/": {
+    "title": "Understanding rental security deposits | Samarth Rentals",
+    "indexable": false,
+    "kind": "guide"
+  },
+  "/guides/pune-to-mahabaleshwar/": {
+    "title": "Planning a Pune to Mahabaleshwar road trip | Samarth Rentals",
+    "indexable": false,
+    "kind": "guide"
+  },
+  "/faq/": {
+    "title": "Self Drive Rental FAQs & Policies | Samarth Rentals",
+    "indexable": false,
+    "kind": "main"
+  },
+  "/about/": {
+    "title": "About Samarth Rentals | Pune Rental Enquiries",
+    "indexable": false,
+    "kind": "main"
+  },
+  "/contact/": {
+    "title": "Contact Samarth Rentals | Pune Car Rental",
+    "indexable": false,
+    "kind": "main"
+  },
+  "/book/": {
+    "title": "Request a Rental Quote | Samarth Rentals",
+    "indexable": false,
+    "kind": "main"
+  },
+  "/reserve/": {
+    "title": "Online Rental Booking | Samarth Rentals",
+    "indexable": false,
+    "kind": "main"
+  }
+}

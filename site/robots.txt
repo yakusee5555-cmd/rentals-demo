@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# Preview: all HTML pages carry noindex. Protect staging with authentication.
