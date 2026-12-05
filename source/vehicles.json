@@ -92,7 +92,7 @@
     "price": 3499,
     "deposit": 15000,
     "seats": 4,
-    "trans": "Manual \u00b7 4x4",
+    "trans": "Manual · 4x4",
     "fuel": "Diesel",
     "ac": "Yes",
     "luggage": "2 bags",
@@ -166,28 +166,6 @@
       640
     ],
     "image": "bmw.webp"
-  },
-  {
-    "id": "monthly",
-    "type": "car",
-    "name": "Monthly Rentals",
-    "cat": "Monthly",
-    "alt": "Family enjoying a long road trip in a rental SUV",
-    "price": 21999,
-    "deposit": 5000,
-    "seats": "5\u20137",
-    "trans": "Manual & Automatic",
-    "fuel": "Petrol \u00b7 Diesel \u00b7 CNG",
-    "ac": "Yes",
-    "luggage": "Varies by car",
-    "km": 100,
-    "extraKm": 12,
-    "monthly": true,
-    "dimensions": [
-      960,
-      540
-    ],
-    "image": "monthly.webp"
   },
   {
     "id": "alto",
