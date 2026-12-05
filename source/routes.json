@@ -438,5 +438,80 @@
     "title": "Online Rental Booking | Samarth Rentals",
     "indexable": false,
     "kind": "main"
+  },
+  "/pricing/": {
+    "title": "Car Rental Pricing in Pune | Samarth Rentals",
+    "indexable": false,
+    "kind": "main"
+  },
+  "/how-to-book/": {
+    "title": "How to Book Your Self-Drive Car | Samarth Rentals",
+    "indexable": false,
+    "kind": "main"
+  },
+  "/rental-rules/": {
+    "title": "Self-Drive Car Rental Rules | Samarth Rentals",
+    "indexable": false,
+    "kind": "main"
+  },
+  "/terms-and-conditions/": {
+    "title": "Terms and Conditions | Samarth Rentals",
+    "indexable": false,
+    "kind": "main"
+  },
+  "/privacy-policy/": {
+    "title": "Privacy Policy | Samarth Rentals",
+    "indexable": false,
+    "kind": "main"
+  },
+  "/cancellation-policy/": {
+    "title": "Cancellation and Refund Policy | Samarth Rentals",
+    "indexable": false,
+    "kind": "main"
+  },
+  "/reviews/": {
+    "title": "Google Reviews | Samarth Rentals",
+    "indexable": false,
+    "kind": "main"
+  },
+  "/service-areas/": {
+    "title": "Areas We Cover | Samarth Rentals",
+    "indexable": false,
+    "kind": "main"
+  },
+  "/booking/": {
+    "title": "Book a Car | Samarth Rentals",
+    "indexable": false,
+    "kind": "main"
+  },
+  "/checkout/": {
+    "title": "Checkout | Samarth Rentals",
+    "indexable": false,
+    "kind": "main"
+  },
+  "/booking-confirmation/": {
+    "title": "Booking Confirmation | Samarth Rentals",
+    "indexable": false,
+    "kind": "main"
+  },
+  "/login/": {
+    "title": "Log In | Samarth Rentals",
+    "indexable": false,
+    "kind": "main"
+  },
+  "/register/": {
+    "title": "Create an Account | Samarth Rentals",
+    "indexable": false,
+    "kind": "main"
+  },
+  "/account/": {
+    "title": "My Account | Samarth Rentals",
+    "indexable": false,
+    "kind": "main"
+  },
+  "/account/bookings/": {
+    "title": "My Bookings | Samarth Rentals",
+    "indexable": false,
+    "kind": "main"
   }
 }
