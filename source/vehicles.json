@@ -4,7 +4,7 @@
     "type": "car",
     "name": "Maruti Suzuki Swift",
     "cat": "Hatchback",
-    "alt": "Red Maruti Suzuki Swift hatchback, front three-quarter studio view",
+    "alt": "White Maruti Suzuki Swift hatchback, front three-quarter view on a white background",
     "price": 1499,
     "deposit": 5000,
     "seats": 5,
@@ -16,7 +16,7 @@
     "extraKm": 12,
     "dimensions": [
       960,
-      540
+      640
     ],
     "image": "swift.webp"
   },
@@ -25,7 +25,7 @@
     "type": "car",
     "name": "Maruti Suzuki Baleno",
     "cat": "Hatchback",
-    "alt": "Silver Maruti Suzuki Baleno premium hatchback",
+    "alt": "Maruti Suzuki Baleno premium hatchback, three-quarter view on a white background",
     "price": 1699,
     "deposit": 5000,
     "seats": 5,
@@ -37,7 +37,7 @@
     "extraKm": 12,
     "dimensions": [
       960,
-      576
+      640
     ],
     "image": "baleno.webp"
   },
@@ -46,7 +46,7 @@
     "type": "car",
     "name": "Maruti Suzuki Dzire",
     "cat": "Sedan",
-    "alt": "Red Maruti Suzuki Dzire compact sedan at sunset",
+    "alt": "Maruti Suzuki Dzire compact sedan, three-quarter view on a white background",
     "price": 1799,
     "deposit": 5000,
     "seats": 5,
@@ -57,7 +57,7 @@
     "km": 250,
     "extraKm": 11,
     "dimensions": [
-      673,
+      960,
       640
     ],
     "image": "dzire.webp"
@@ -67,7 +67,7 @@
     "type": "car",
     "name": "Hyundai Creta",
     "cat": "SUV",
-    "alt": "Dark Hyundai Creta SUV, rear three-quarter view on an open plain at twilight",
+    "alt": "Hyundai Creta SUV, three-quarter view on a white background",
     "price": 2999,
     "deposit": 10000,
     "seats": 5,
@@ -79,7 +79,7 @@
     "extraKm": 15,
     "dimensions": [
       960,
-      514
+      640
     ],
     "image": "creta.webp"
   },
@@ -88,11 +88,11 @@
     "type": "car",
     "name": "Mahindra Thar 4x4",
     "cat": "SUV",
-    "alt": "Red Mahindra Thar off-roader on a muddy green trail in the Sahyadris",
+    "alt": "Mahindra Thar 4x4 off-roader, three-quarter view on a white background",
     "price": 3499,
     "deposit": 15000,
     "seats": 4,
-    "trans": "Manual · 4x4",
+    "trans": "Manual \u00b7 4x4",
     "fuel": "Diesel",
     "ac": "Yes",
     "luggage": "2 bags",
@@ -100,7 +100,7 @@
     "extraKm": 18,
     "dimensions": [
       960,
-      540
+      640
     ],
     "image": "thar.webp"
   },
@@ -109,7 +109,7 @@
     "type": "car",
     "name": "Maruti Suzuki Ertiga",
     "cat": "MUV",
-    "alt": "Grey Maruti Suzuki Ertiga 7-seater MPV",
+    "alt": "Maruti Suzuki Ertiga 7-seater MPV, three-quarter view on a white background",
     "price": 2799,
     "deposit": 8000,
     "seats": 7,
@@ -121,7 +121,7 @@
     "extraKm": 13,
     "dimensions": [
       960,
-      540
+      640
     ],
     "image": "ertiga.webp"
   },
@@ -130,7 +130,7 @@
     "type": "car",
     "name": "Toyota Innova Crysta",
     "cat": "MUV",
-    "alt": "White Toyota Innova Crysta premium MPV",
+    "alt": "White Toyota Innova Crysta premium MPV, three-quarter view on a white background",
     "price": 4499,
     "deposit": 15000,
     "seats": 7,
@@ -141,8 +141,8 @@
     "km": 300,
     "extraKm": 20,
     "dimensions": [
-      736,
-      414
+      960,
+      640
     ],
     "image": "innova.webp"
   },
@@ -151,7 +151,7 @@
     "type": "car",
     "name": "BMW 3 Series",
     "cat": "Luxury",
-    "alt": "Black BMW 330i M Sport sedan in a studio",
+    "alt": "BMW 3 Series sedan, three-quarter view on a white background",
     "price": 7999,
     "deposit": 25000,
     "seats": 5,
@@ -163,31 +163,9 @@
     "extraKm": 25,
     "dimensions": [
       960,
-      540
-    ],
-    "image": "bmw.webp"
-  },
-  {
-    "id": "traveller",
-    "type": "car",
-    "name": "Force Traveller 12-Seater",
-    "cat": "Tempo Traveller",
-    "alt": "White Force Tempo Traveller parked on a rural road under trees",
-    "price": 5999,
-    "deposit": 10000,
-    "seats": 12,
-    "trans": "Manual · Driver incl.",
-    "fuel": "Diesel",
-    "ac": "Yes",
-    "luggage": "10 bags",
-    "km": 300,
-    "extraKm": 22,
-    "driverIncl": true,
-    "dimensions": [
-      954,
       640
     ],
-    "image": "traveller.webp"
+    "image": "bmw.webp"
   },
   {
     "id": "monthly",
@@ -197,9 +175,9 @@
     "alt": "Family enjoying a long road trip in a rental SUV",
     "price": 21999,
     "deposit": 5000,
-    "seats": "5–7",
+    "seats": "5\u20137",
     "trans": "Manual & Automatic",
-    "fuel": "Petrol · Diesel · CNG",
+    "fuel": "Petrol \u00b7 Diesel \u00b7 CNG",
     "ac": "Yes",
     "luggage": "Varies by car",
     "km": 100,
@@ -216,7 +194,7 @@
     "type": "car",
     "name": "Maruti Suzuki Alto K10",
     "cat": "Economy",
-    "alt": "Silver Maruti Suzuki Alto K10 hatchback in a studio",
+    "alt": "Maruti Suzuki Alto K10 hatchback, three-quarter view on a white background",
     "price": 1199,
     "deposit": 3000,
     "seats": 5,
@@ -227,8 +205,8 @@
     "km": 250,
     "extraKm": 10,
     "dimensions": [
-      688,
-      360
+      960,
+      640
     ],
     "image": "alto.webp"
   },
@@ -237,7 +215,7 @@
     "type": "car",
     "name": "Maruti Suzuki WagonR",
     "cat": "Economy",
-    "alt": "Dark blue Maruti Suzuki WagonR tall-boy hatchback",
+    "alt": "Maruti Suzuki WagonR hatchback, three-quarter view on a white background",
     "price": 1299,
     "deposit": 3000,
     "seats": 5,
@@ -248,8 +226,8 @@
     "km": 250,
     "extraKm": 10,
     "dimensions": [
-      800,
-      400
+      960,
+      640
     ],
     "image": "wagonr.webp"
   },
@@ -279,7 +257,7 @@
     "type": "car",
     "name": "Tata Nexon",
     "cat": "SUV",
-    "alt": "Blue Tata Nexon compact SUV near a rocky waterfall",
+    "alt": "Tata Nexon compact SUV, three-quarter view on a white background",
     "price": 2499,
     "deposit": 8000,
     "seats": 5,
@@ -291,7 +269,7 @@
     "extraKm": 14,
     "dimensions": [
       960,
-      525
+      640
     ],
     "image": "nexon.webp"
   },
@@ -300,7 +278,7 @@
     "type": "car",
     "name": "Kia Seltos",
     "cat": "SUV",
-    "alt": "White Kia Seltos SUV against a dark background",
+    "alt": "Kia Seltos SUV, three-quarter view on a white background",
     "price": 3199,
     "deposit": 10000,
     "seats": 5,
@@ -311,8 +289,8 @@
     "km": 250,
     "extraKm": 16,
     "dimensions": [
-      600,
-      281
+      960,
+      640
     ],
     "image": "seltos.webp"
   },
@@ -321,7 +299,7 @@
     "type": "car",
     "name": "Mahindra Scorpio-N",
     "cat": "SUV",
-    "alt": "Olive green Mahindra Scorpio-N SUV with headlights on in a studio",
+    "alt": "Mahindra Scorpio-N SUV, three-quarter view on a white background",
     "price": 3999,
     "deposit": 15000,
     "seats": 7,
@@ -332,8 +310,8 @@
     "km": 250,
     "extraKm": 18,
     "dimensions": [
-      930,
-      620
+      960,
+      640
     ],
     "image": "scorpio.webp"
   },
@@ -342,7 +320,7 @@
     "type": "car",
     "name": "Toyota Innova Hycross",
     "cat": "MUV",
-    "alt": "Dark blue Toyota Innova Hycross hybrid MPV on a white background",
+    "alt": "Toyota Innova Hycross hybrid MPV, three-quarter view on a white background",
     "price": 4999,
     "deposit": 15000,
     "seats": 7,
@@ -354,198 +332,8 @@
     "extraKm": 20,
     "dimensions": [
       960,
-      540
-    ],
-    "image": "hycross.webp"
-  },
-  {
-    "id": "activa",
-    "type": "bike",
-    "name": "Honda Activa 6G",
-    "cat": "Scooters",
-    "alt": "Blue Honda Activa scooter on a white background",
-    "price": 499,
-    "deposit": 2000,
-    "seats": 2,
-    "engine": "110 cc",
-    "mileage": "60 km/l",
-    "km": 150,
-    "extraKm": 5,
-    "dimensions": [
-      690,
-      388
-    ],
-    "image": "activa.webp"
-  },
-  {
-    "id": "pulsar",
-    "type": "bike",
-    "name": "Bajaj Pulsar 150",
-    "cat": "Commuter",
-    "alt": "Black Bajaj Pulsar motorcycle parked on an empty city road",
-    "price": 799,
-    "deposit": 3000,
-    "seats": 2,
-    "engine": "150 cc",
-    "mileage": "45 km/l",
-    "km": 200,
-    "extraKm": 6,
-    "dimensions": [
-      808,
-      600
-    ],
-    "image": "pulsar.webp"
-  },
-  {
-    "id": "classic350",
-    "type": "bike",
-    "name": "Royal Enfield Classic 350",
-    "cat": "Premium",
-    "alt": "Brown and cream Royal Enfield Classic 350 motorcycle, side profile",
-    "price": 1299,
-    "deposit": 5000,
-    "seats": 2,
-    "engine": "350 cc",
-    "mileage": "35 km/l",
-    "km": 250,
-    "extraKm": 8,
-    "dimensions": [
-      960,
-      540
-    ],
-    "image": "classic350.webp"
-  },
-  {
-    "id": "duke",
-    "type": "bike",
-    "name": "KTM 390 Duke",
-    "cat": "Premium",
-    "alt": "Rider leaning into a corner on a KTM 390 Duke motorcycle",
-    "price": 1499,
-    "deposit": 8000,
-    "seats": 2,
-    "engine": "390 cc",
-    "mileage": "28 km/l",
-    "km": 200,
-    "extraKm": 10,
-    "dimensions": [
-      960,
-      540
-    ],
-    "image": "duke.webp"
-  },
-  {
-    "id": "himalayan",
-    "type": "bike",
-    "name": "Royal Enfield Himalayan 411",
-    "cat": "Adventure",
-    "alt": "Black Royal Enfield Himalayan adventure motorcycle with mountains behind",
-    "price": 1599,
-    "deposit": 8000,
-    "seats": 2,
-    "engine": "411 cc",
-    "mileage": "30 km/l",
-    "km": 250,
-    "extraKm": 9,
-    "dimensions": [
-      960,
-      540
-    ],
-    "image": "himalayan.webp"
-  },
-  {
-    "id": "access",
-    "type": "bike",
-    "name": "Suzuki Access 125",
-    "cat": "Scooters",
-    "alt": "Blue Suzuki Access 125 scooter in side profile on a white background",
-    "price": 549,
-    "deposit": 2000,
-    "seats": 2,
-    "engine": "125 cc",
-    "mileage": "52 km/l",
-    "km": 150,
-    "extraKm": 5,
-    "dimensions": [
-      600,
-      450
-    ],
-    "image": "access.webp"
-  },
-  {
-    "id": "jupiter",
-    "type": "bike",
-    "name": "TVS Jupiter",
-    "cat": "Scooters",
-    "alt": "Silver TVS Jupiter scooter, front three-quarter view",
-    "price": 499,
-    "deposit": 2000,
-    "seats": 2,
-    "engine": "110 cc",
-    "mileage": "62 km/l",
-    "km": 150,
-    "extraKm": 5,
-    "dimensions": [
-      960,
-      540
-    ],
-    "image": "jupiter.webp"
-  },
-  {
-    "id": "ntorq",
-    "type": "bike",
-    "name": "TVS Ntorq 125",
-    "cat": "Scooters",
-    "alt": "Red and black TVS Ntorq 125 sporty scooter, front three-quarter view",
-    "price": 649,
-    "deposit": 2500,
-    "seats": 2,
-    "engine": "125 cc",
-    "mileage": "47 km/l",
-    "km": 150,
-    "extraKm": 6,
-    "dimensions": [
-      890,
-      594
-    ],
-    "image": "ntorq.webp"
-  },
-  {
-    "id": "fz",
-    "type": "bike",
-    "name": "Yamaha FZ-S",
-    "cat": "Commuter",
-    "alt": "Blue Yamaha FZ-S motorcycle in side profile",
-    "price": 899,
-    "deposit": 3000,
-    "seats": 2,
-    "engine": "149 cc",
-    "mileage": "50 km/l",
-    "km": 200,
-    "extraKm": 6,
-    "dimensions": [
-      600,
-      338
-    ],
-    "image": "fz.webp"
-  },
-  {
-    "id": "hunter",
-    "type": "bike",
-    "name": "Royal Enfield Hunter 350",
-    "cat": "Premium",
-    "alt": "Black Royal Enfield Hunter 350 motorcycle, front three-quarter view",
-    "price": 1199,
-    "deposit": 5000,
-    "seats": 2,
-    "engine": "350 cc",
-    "mileage": "36 km/l",
-    "km": 250,
-    "extraKm": 8,
-    "dimensions": [
-      842,
       640
     ],
-    "image": "hunter.webp"
+    "image": "hycross.webp"
   }
 ]

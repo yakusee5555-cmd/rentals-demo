@@ -9,11 +9,6 @@
     "indexable": false,
     "kind": "car"
   },
-  "/bikes/": {
-    "title": "Rental bikes and scooters in Pune | Samarth Rentals",
-    "indexable": false,
-    "kind": "bike"
-  },
   "/cars/swift/": {
     "title": "Maruti Suzuki Swift rental in Pune | Samarth Rentals",
     "indexable": false,
@@ -54,11 +49,6 @@
     "indexable": false,
     "kind": "car"
   },
-  "/cars/traveller/": {
-    "title": "Force Traveller 12-Seater rental in Pune | Samarth Rentals",
-    "indexable": false,
-    "kind": "car"
-  },
   "/cars/alto/": {
     "title": "Maruti Suzuki Alto K10 rental in Pune | Samarth Rentals",
     "indexable": false,
@@ -93,56 +83,6 @@
     "title": "Toyota Innova Hycross rental in Pune | Samarth Rentals",
     "indexable": false,
     "kind": "car"
-  },
-  "/bikes/activa/": {
-    "title": "Honda Activa 6G rental in Pune | Samarth Rentals",
-    "indexable": false,
-    "kind": "bike"
-  },
-  "/bikes/pulsar/": {
-    "title": "Bajaj Pulsar 150 rental in Pune | Samarth Rentals",
-    "indexable": false,
-    "kind": "bike"
-  },
-  "/bikes/classic350/": {
-    "title": "Royal Enfield Classic 350 rental in Pune | Samarth Rentals",
-    "indexable": false,
-    "kind": "bike"
-  },
-  "/bikes/duke/": {
-    "title": "KTM 390 Duke rental in Pune | Samarth Rentals",
-    "indexable": false,
-    "kind": "bike"
-  },
-  "/bikes/himalayan/": {
-    "title": "Royal Enfield Himalayan 411 rental in Pune | Samarth Rentals",
-    "indexable": false,
-    "kind": "bike"
-  },
-  "/bikes/access/": {
-    "title": "Suzuki Access 125 rental in Pune | Samarth Rentals",
-    "indexable": false,
-    "kind": "bike"
-  },
-  "/bikes/jupiter/": {
-    "title": "TVS Jupiter rental in Pune | Samarth Rentals",
-    "indexable": false,
-    "kind": "bike"
-  },
-  "/bikes/ntorq/": {
-    "title": "TVS Ntorq 125 rental in Pune | Samarth Rentals",
-    "indexable": false,
-    "kind": "bike"
-  },
-  "/bikes/fz/": {
-    "title": "Yamaha FZ-S rental in Pune | Samarth Rentals",
-    "indexable": false,
-    "kind": "bike"
-  },
-  "/bikes/hunter/": {
-    "title": "Royal Enfield Hunter 350 rental in Pune | Samarth Rentals",
-    "indexable": false,
-    "kind": "bike"
   },
   "/services/": {
     "title": "Car Rental Services in Pune | Samarth Rentals",
@@ -221,11 +161,6 @@
   },
   "/services/wedding-event-car-rental/": {
     "title": "Wedding and event car rental in Pune | Samarth Rentals",
-    "indexable": false,
-    "kind": "service"
-  },
-  "/services/tempo-traveller-rental/": {
-    "title": "Tempo Traveller rental in Pune | Samarth Rentals",
     "indexable": false,
     "kind": "service"
   },
