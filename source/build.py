@@ -142,12 +142,59 @@ ILLUS = '<div class="notice warn"><p><strong>Illustrative rates — awaiting cli
 # --- Pricing ---
 setp('/pricing/')
 _price_rows = ''.join(f'<tr><td>{E(v["name"])}</td><td>{E(v["cat"])}</td><td>{money(v["price"])}/day</td><td>{v["km"]} km/day</td><td>{money(v["deposit"])}</td><td>{money(v["extraKm"])}/km</td></tr>' for v in V if v['type']=='car' and not v.get('monthly'))
-_price_cards = '<div class="price-cards"><div class="price-card"><span class="meta">Most popular · reference card</span><h3>Hatchback / 5 Seater</h3><div class="big">₹2,000 <small>/24 hrs</small></div><p class="mini">350 km included · reference figure, illustrative only</p><ul><li>Petrol, CNG &amp; Automatic options</li><li>350 km/day free</li><li>₹5/km after limit</li><li>Creta Diesel from ₹3,500</li><li>₹200/hr overtime</li></ul>' + btn('/booking/','Book This Ride') + '</div><div class="price-card"><span class="meta">For groups · reference card</span><h3>7 Seater (Ertiga / Innova)</h3><div class="big">₹3,000 <small>/24 hrs</small></div><p class="mini">350 km included · reference figure, illustrative only</p><ul><li>Ertiga ₹3,000 · Innova ₹4,500</li><li>Petrol, CNG &amp; Diesel</li><li>350 km/day free</li><li>₹7/km after limit</li><li>₹200/hr overtime</li></ul>' + btn('/booking/','Book This Ride') + '</div></div><div class="notice"><p><strong>Doorstep delivery:</strong> reference figure +₹600 anywhere in Hinjawadi (illustrative). Delivery charges are confirmed in writing for your exact pickup and return points — no fixed delivery fee is published as verified.</p></div>'
+# --- Pricing plan tiers (computed from the catalogue — no invented rates) ---
+# "From" price = lowest daily rate in the tier. Weekly = from x 7, Monthly = from x 30.
+# The catalogue publishes NO weekly/monthly discount, so none is claimed anywhere.
+_TIERS = [
+    ('Hatchbacks', 'City hatchbacks \u2014 easy to park, light on fuel, best for daily city runs.', ['alto', 'wagonr', 'swift', 'baleno', 'i20'], 'hatch', False),
+    ('Sedans & SUVs', 'Comfortable sedans and SUVs for family trips and outstation drives.', ['dzire', 'nexon', 'creta', 'seltos', 'scorpio'], 'suv', True),
+    ('Premium & 7-Seater', 'Seven-seaters, premium cars and the 4x4 for groups and special trips.', ['ertiga', 'thar', 'innova', 'hycross', 'bmw'], 'premium', False),
+]
+_VMAP = {v['id']: v for v in V}
+_ICONS = {
+    'hatch': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14.5 5.2 10a2 2 0 0 1 1.9-1.4h6.6a2 2 0 0 1 1.8 1.1l2 3.8"/><path d="M3 14.5h18V18h-2.4"/><circle cx="7.6" cy="18" r="1.8"/><circle cx="16.4" cy="18" r="1.8"/><path d="M9.4 18h5.2"/></svg>',
+    'suv': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 15V9.5A1.5 1.5 0 0 1 4.5 8h11a1.5 1.5 0 0 1 1.5 1.5V15"/><path d="M3 15h18v3h-2.2"/><circle cx="7.6" cy="18" r="1.8"/><circle cx="16.4" cy="18" r="1.8"/><path d="M9.4 18h5.2"/><path d="M6 11.5h4M13 11.5h3"/></svg>',
+    'premium': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5l.9 1.8 1.8.9-1.8.9-.9 1.8-.9-1.8-1.8-.9 1.8-.9z"/><path d="M4 15.5 5.2 11a2 2 0 0 1 1.9-1.4h6.6a2 2 0 0 1 1.8 1.1l2 3.8"/><path d="M3 15.5h18V19h-2.4"/><circle cx="7.6" cy="19" r="1.8"/><circle cx="16.4" cy="19" r="1.8"/><path d="M9.4 19h5.2"/></svg>',
+}
+def _rng(vals, fmt):
+    lo, hi = min(vals), max(vals)
+    return fmt(lo) if lo == hi else fmt(lo) + '\u2013' + fmt(hi)
+def _tier_card(name, desc, ids, icon, highlight):
+    vs = [_VMAP[i] for i in ids]
+    frm = min(v['price'] for v in vs)
+    fuels = []
+    for tok in ('Petrol', 'Diesel', 'CNG', 'Hybrid'):
+        if any(tok in v['fuel'] for v in vs):
+            fuels.append(tok)
+    feats = [
+        _rng([v['km'] for v in vs], lambda x: str(x)) + ' km/day included',
+        'Refundable deposit ' + _rng([v['deposit'] for v in vs], money),
+        _rng([v['seats'] for v in vs], lambda x: str(x)) + ' seats \u00b7 ' + ' & '.join(fuels),
+        'Manual & Automatic options' if any('Automatic' in v['trans'] for v in vs) else 'Manual transmission',
+        'Extra km ' + _rng([v['extraKm'] for v in vs], money) + '/km',
+    ]
+    models = ' \u00b7 '.join(v['name'].replace('Maruti Suzuki ', '').replace('Toyota ', '').replace('Hyundai ', '').replace('Tata ', '').replace('Kia ', '').replace('Mahindra ', '').replace('BMW ', 'BMW ') for v in vs)
+    badge = '<span class="plan-badge">Most Popular</span>' if highlight else ''
+    return (f'<article class="plan-card{" highlight" if highlight else ""}" data-daily="{frm}" data-weekly="{frm * 7}" data-monthly="{frm * 30}">{badge}'
+        f'<div class="plan-icon">{_ICONS[icon]}</div><h3>{E(name)}</h3><p class="plan-desc">{E(desc)}</p>'
+        f'<p class="plan-models">{E(models)}</p>'
+        f'<div class="plan-price"><strong>{money(frm)}</strong> <small>/day</small></div>'
+        f'<p class="plan-perday mini">Starting rate in this category \u00b7 illustrative</p>'
+        f'<ul class="plan-feats">' + ''.join(f'<li>{E(f)}</li>' for f in feats) + '</ul>'
+        + btn('/booking/', 'Book this category') + a('/cars/', 'View these cars \u2192', 'textlink') + '</article>')
+_price_cards = ('<div class="plan-toggle-wrap"><div class="plan-toggle" role="group" aria-label="Rental period" data-plan-toggle>'
+    '<button type="button" data-cycle="daily" aria-pressed="true">Daily</button>'
+    '<button type="button" data-cycle="weekly" aria-pressed="false">Weekly <span>7 days</span></button>'
+    '<button type="button" data-cycle="monthly" aria-pressed="false">Monthly <span>30 days</span></button></div>'
+    '<p class="mini">Weekly total = daily rate \u00d7 7. Monthly total = daily rate \u00d7 30. No weekly or monthly discount is published in the catalogue \u2014 ask the rental desk for a long-rental quote.</p></div>'
+    '<div class="plan-cards">' + ''.join(_tier_card(*t) for t in _TIERS) + '</div>'
+    '<div class="notice"><p><strong>Reference card vs catalogue:</strong> the reference pricing image (GoGo) shows a hatchback at \u20b92,000/day with 350 km included and \u20b95/km after, and a 7-seater at \u20b93,000/day \u2014 while the catalogue shows e.g. Swift at \u20b91,499/day, 250 km, \u20b912/km. They disagree; both are illustrative until the operator supplies one approved rate card.</p></div>'
+    '<div class="notice"><p><strong>Doorstep delivery:</strong> reference figure +\u20b9600 anywhere in Hinjawadi (illustrative). Delivery charges are confirmed in writing for your exact pickup and return points \u2014 no fixed delivery fee is published as verified.</p></div>')
 _calc_opts = ''.join(f'<option value="{E(v["id"])}" data-price="{v["price"]}" data-deposit="{v["deposit"]}" data-km="{v["km"]}" data-extra="{v["extraKm"]}">{E(v["name"])} — {money(v["price"])}/day</option>' for v in V if v['type']=='car' and not v.get('monthly'))
 _calc = f'<form data-pricecalc><div class="formgrid"><div class="field"><label for="pc-vehicle">Vehicle</label><select id="pc-vehicle" name="vehicle" required><option value="">Select vehicle</option>{_calc_opts}</select></div><div class="field"><label for="pc-days">Rental days</label><input id="pc-days" name="days" type="number" min="1" max="30" value="2" required></div><div class="field"><label for="pc-km">Expected total km</label><input id="pc-km" name="km" type="number" min="0" value="500"></div></div><div class="estimate" id="pricecalc-result" aria-live="polite">Choose a vehicle and rental length for an estimate.</div></form>'
 page('/pricing/','Car Rental Pricing in Pune | Samarth Rentals','Transparent illustrative rental charges: daily rates, deposits, kilometre allowances, extra-km and overtime charges. Final quote from the rental desk.',
  intro('Rental pricing in Pune','What a rental can cost — rent, refundable deposit and the charges that change the total. Read the labels: these are illustrative figures until the operator approves real rates.')
- + ILLUS + _price_cards
+ + '<div class="wrap">' + ILLUS + _price_cards + '</div>'
  + sec('Illustrative daily rates (catalogue)','Same catalogue rates as the fleet pages. Rent, deposit and kilometre allowance shown together, as on competitor fleet pages.','<div class="panel table-scroll"><table class="summary-table"><tr><td><strong>Vehicle</strong></td><td><strong>Category</strong></td><td><strong>Rate</strong></td><td><strong>Included</strong></td><td><strong>Deposit</strong></td><td><strong>Extra km</strong></td></tr>' + _price_rows + '</table></div><p class="mini">Note: the reference card (₹2,000/day, 350 km, ₹5/km) and the catalogue (e.g. Swift ₹1,499/day, 250 km, ₹12/km) disagree — both are illustrative. The operator must supply one approved rate card before launch.</p>')
  + sec('Estimate your rental','Pick a vehicle and your trip length.','<div class="panel">' + _calc + '</div>')
  + sec('Other charges to ask about','Fuel, tolls, tax, delivery, cleaning and late return are not in the daily rate.','<div class="prose"><h3>Fuel</h3><p>Fuel is not included unless stated in writing. Return the car at the same fuel level recorded at handover; excess fuel is not refunded under the proposed policy.</p><h3>Delivery &amp; pickup</h3><p>Doorstep delivery is offered on request; the charge is confirmed for your exact addresses before payment. No fixed verified delivery fee is published.</p><h3>Late return &amp; overtime</h3><p>Reference figure ₹200/hr overtime. A one-hour return buffer and extension rules are proposed in the rental rules — awaiting client approval.</p><h3>Taxes</h3><p>Ask whether the quoted rate includes tax. The estimate above excludes tax.</p><h3>Cleaning</h3><p>Proposed ordinary cleaning charge ₹250–₹300, depending on vehicle and condition — awaiting approval. Extraordinary cleaning or damage is charged separately.</p></div>' + btn('/rental-rules/','Read the rental rules',True)))
